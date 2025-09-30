@@ -1,0 +1,30 @@
+# Neovim runtime files
+plugin/
+.netrwhist
+*.swp
+*.swo
+*~
+
+# lazy.nvim
+.lazy.lock
+
+# LSP and Mason
+.luarc.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.directory
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Startup time logs
+startup_times.log
