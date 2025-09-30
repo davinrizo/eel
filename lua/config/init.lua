@@ -10,9 +10,6 @@ require("config.keymaps") -- Keybindings
 -- Load lazy.nvim and plugins
 require("config.lazy").setup()
 
--- Minimal status line (will be replaced with lualine in Story 2.5)
-vim.opt.statusline = "%f %m %= %l:%c %p%%"
-
 local M = {}
 
 return M
