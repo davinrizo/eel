@@ -54,11 +54,13 @@ return {
     wk.register({
       ["<leader>b"] = { name = "+buffer" },
       ["<leader>c"] = { name = "+code" },
-      ["<leader>d"] = { name = "+diagnostic" },
+      ["<leader>d"] = { name = "+debug/diagnostic" },
       ["<leader>f"] = { name = "+find" },
       ["<leader>g"] = { name = "+git" },
       ["<leader>l"] = { name = "lazy" },
+      ["<leader>p"] = { name = "+performance" },
       ["<leader>q"] = { name = "quit" },
+      ["<leader>t"] = { name = "+terminal" },
       ["<leader>w"] = { name = "+window" },
       ["<leader>r"] = { name = "+rename" },
     })
@@ -93,6 +95,21 @@ return {
       ["<leader>f"] = { "Format buffer" },
       ["<leader>d"] = { "Show diagnostic" },
       ["<leader>dl"] = { "Diagnostic list" },
+
+      -- Git (registered in gitsigns.lua)
+      ["<leader>gs"] = { "Stage hunk" },
+      ["<leader>gr"] = { "Reset hunk" },
+      ["<leader>gS"] = { "Stage buffer" },
+      ["<leader>gu"] = { "Undo stage hunk" },
+      ["<leader>gR"] = { "Reset buffer" },
+      ["<leader>gp"] = { "Preview hunk" },
+      ["<leader>gb"] = { "Blame line" },
+      ["<leader>gtb"] = { "Toggle line blame" },
+      ["<leader>gd"] = { "Diff this" },
+      ["<leader>gD"] = { "Diff this ~" },
+      ["<leader>gtd"] = { "Toggle deleted" },
+      ["]c"] = { "Next git hunk" },
+      ["[c"] = { "Previous git hunk" },
 
       -- Quit
       ["<leader>q"] = { "Quit" },
